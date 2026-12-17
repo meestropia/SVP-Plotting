@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="5bc5cb0c-9f1b-4ba2-8d22-9af650102877" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.idea/SVP Plotting.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Readme.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/SVP_Plotting.py" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.1676491808567072E-16" />
+      <entry key="MS500" value="9.399306257196499E-4" />
+      <entry key="S2" value="0.9242046500005209" />
+      <entry key="S5" value="6.199334032159462" />
+      <entry key="S10" value="14.208337906711831" />
+      <entry key="S30" value="27.221554565059115" />
+      <entry key="S60" value="32.485848382805266" />
+      <entry key="M2" value="35.784599795922944" />
+      <entry key="M5" value="43.189394634229394" />
+      <entry key="M10" value="55.14495409998841" />
+      <entry key="M15" value="63.34114585317081" />
+      <entry key="M30" value="76.56227522309614" />
+      <entry key="H1" value="86.67640149842344" />
+      <entry key="H2" value="93.17400937093669" />
+      <entry key="H4" value="96.8989193589654" />
+      <entry key="D1" value="100.2882118085021" />
+      <entry key="W1" value="100.89759333322212" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0" />
+      <entry key="S2" value="1.0" />
+      <entry key="S5" value="1.0" />
+      <entry key="S10" value="1.0" />
+      <entry key="S30" value="1.0" />
+      <entry key="S60" value="1.0" />
+      <entry key="M2" value="1.0000000038755996" />
+      <entry key="M5" value="1.0004318526211682" />
+      <entry key="M10" value="1.0207810640047195" />
+      <entry key="M15" value="1.0755866654560866" />
+      <entry key="M30" value="1.2749302919943282" />
+      <entry key="H1" value="1.5243379558970802" />
+      <entry key="H2" value="1.7241118393570702" />
+      <entry key="H4" value="1.8509476125808617" />
+      <entry key="D1" value="1.973457818003875" />
+      <entry key="W1" value="1.996164405420028" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="6.166690220026035E-16" />
+      <entry key="MS500" value="0.0018052790443159638" />
+      <entry key="S2" value="1.0940115939850852" />
+      <entry key="S5" value="6.687283222340111" />
+      <entry key="S10" value="14.902742514509312" />
+      <entry key="S30" value="28.104303814316793" />
+      <entry key="S60" value="33.424812156595436" />
+      <entry key="M2" value="36.7534184214261" />
+      <entry key="M5" value="44.17708860086406" />
+      <entry key="M10" value="56.15911414050049" />
+      <entry key="M15" value="64.41208243460322" />
+      <entry key="M30" value="77.83454457103356" />
+      <entry key="H1" value="88.19922147248465" />
+      <entry key="H2" value="94.89729054106462" />
+      <entry key="H4" value="98.749429357763" />
+      <entry key="D1" value="102.26159314816823" />
+      <entry key="W1" value="102.8937467199457" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 2,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3MKR71GjuEGrSlNKMK1t8vFV8kx" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;Python.SVP_Plotting.executor&quot;: &quot;Run&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.jshint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.jshint&quot;: &quot;&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;python.packages.toolwindow.project.migrated.to.right.top.v2&quot;: &quot;true&quot;
+  }
+}</component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-python-sdk-34611be1ca5a-e0583fc556d1-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-263.7307.206" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="5bc5cb0c-9f1b-4ba2-8d22-9af650102877" name="Changes" comment="" />
+      <created>1795097104747</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1795097104747</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>
